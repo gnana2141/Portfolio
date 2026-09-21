@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.cache/
+Local-Voice-Studio/models/
+Local-Voice-Studio/bin/
+Local-Voice-Studio/jobs/
+Local-Voice-Studio/audio-output/
+Local-Voice-Studio/*.wav
+Local-Voice-Studio/*.mp3
+Local-Voice-Studio/*.m4a
