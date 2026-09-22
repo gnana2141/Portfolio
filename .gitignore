@@ -13,3 +13,9 @@ Local-Voice-Studio/audio-output/
 Local-Voice-Studio/*.wav
 Local-Voice-Studio/*.mp3
 Local-Voice-Studio/*.m4a
+
+# Private recordings and superseded local previews
+dist/profile-intro-real-voice.mp4
+dist/profile-intro-enhanced.mp4
+dist/profile-intro-ai-andrew.mp4
+.vercel/
