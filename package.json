@@ -1,0 +1,12 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio focused on enterprise AI, ERP implementation, data products, and product leadership",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --directory dist"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}

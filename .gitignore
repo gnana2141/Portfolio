@@ -19,3 +19,4 @@ dist/profile-intro-real-voice.mp4
 dist/profile-intro-enhanced.mp4
 dist/profile-intro-ai-andrew.mp4
 .vercel/
+node_modules/
